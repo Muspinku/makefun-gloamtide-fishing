@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLOAMTIDE — Fish the Hour the Harbor Forgets</title>
+<meta name="description" content="A dusk-to-midnight fishing game: 24 species, 4 tide zones, 18 tackle upgrades, and a ledger that prices every dusk.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <div id="game-wrap">
+    <canvas id="scene" width="1280" height="800" aria-label="GLOAMTIDE fishing scene"></canvas>
+
+    <!-- Top HUD bar: day, tide clock, catch tallies, coins, active zone -->
+    <div id="hud" role="status" aria-live="off"></div>
+
+    <!-- Big center prompt: HOOKED / ! / SURGE — LET GO! -->
+    <div id="prompt" aria-hidden="true"></div>
+
+    <!-- Tension gauge, shown during the fight -->
+    <div id="gauge" aria-hidden="true">
+      <div id="gauge-label">LINE TENSION</div>
+      <div id="gauge-track">
+        <div id="gauge-safe"></div>
+        <div id="gauge-danger"></div>
+        <div id="gauge-fill"></div>
+        <div id="gauge-needle"></div>
+      </div>
+      <div id="gauge-state">STEADY</div>
+    </div>
+
+    <!-- Cast power bar -->
+    <div id="power" aria-hidden="true">
+      <div id="power-label">CAST POWER</div>
+      <div id="power-track"><div id="power-fill"></div></div>
+      <div id="power-zone">Lantern Shallows</div>
+    </div>
+
+    <!-- NEW CATCH card -->
+    <div id="catch-card" aria-hidden="true"></div>
+
+    <!-- Ledger / shop / help / title overlay panel -->
+    <div id="panel" aria-hidden="true"></div>
+
+    <!-- Toast messages -->
+    <div id="toast" aria-hidden="true"></div>
+
+    <!-- Bottom hint line -->
+    <div id="hint"></div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
